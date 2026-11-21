@@ -39,7 +39,7 @@ ER 図の作成は手書きでもツールを使用してくださっても構�
 
 - - -
 
-erDiagram
+```erDiagram
 
   users ||--o{ orders : "ユーザーは複数注文する"
   categories ||--o{ products : "カテゴリーは複数商品を持つ"
@@ -81,3 +81,4 @@ erDiagram
     number order_count
     number price
   }
+```
